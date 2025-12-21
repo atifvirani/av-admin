@@ -1,0 +1,5 @@
+{
+  "name": "AV Admin Dashboard",
+  "description": "A modern, elegant, user-friendly business dashboard for AV Admin, handling master data, reporting, and import/export of sales data.",
+  "requestFramePermissions": []
+}
